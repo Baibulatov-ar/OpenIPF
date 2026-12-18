@@ -1,0 +1,9 @@
+Выступление,Модель,SHAP,LIME
+7940,Бейзлайн,"Deadlift2Kg_ok, deadlift2_relative, Bench2Kg_weight","Deadlift2Kg_ok, Squat3Kg_ok, Bench3Kg_ok"
+35209,Бейзлайн,"deadlift2_relative, Deadlift1Kg_weight, deadlift1_relative","Deadlift2Kg_ok, Federation, Squat3Kg_ok"
+15958,Бейзлайн,"Deadlift1Kg_weight, Bench2Kg_weight, Bench1Kg_weight","Deadlift2Kg_ok, Squat3Kg_ok, Sex"
+35077,Бейзлайн,"deadlift2_relative, Deadlift1Kg_weight, Bench2Kg_weight","Deadlift2Kg_ok, Squat3Kg_ok, Bench3Kg_ok"
+7940,Итоговая модель,"Deadlift2Kg_ok, step_ratio, fraction_of_step","Deadlift2Kg_ok, repeat_kg, announced_relative"
+35209,Итоговая модель,"plan_to_limit, prior_success, scaled_request","plan_to_limit, Deadlift2Kg_ok, Deadlift2Kg_weight"
+15958,Итоговая модель,"plan_to_limit, personal_rate, Sex","plan_to_limit, Deadlift2Kg_ok, repeat_kg"
+35077,Итоговая модель,"Federation, plan_to_limit, prior_success","Deadlift2Kg_ok, Squat3Kg_ok, plan_to_limit"

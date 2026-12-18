@@ -1,0 +1,3 @@
+Sex,n,success_rate,mean_prediction,log_loss
+F,18697,0.6464,0.6368,0.6094
+M,36440,0.5628,0.5662,0.6378

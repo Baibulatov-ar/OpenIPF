@@ -1,0 +1,261 @@
+{
+  "train_rate": 0.6206896551724138,
+  "n_trials": {
+    "CatBoost": 40,
+    "XGBoost": 40,
+    "MLP": 30,
+    "TabM": 25,
+    "LightGBM": 40,
+    "ExtraTrees": 25,
+    "RandomForest": 25
+  },
+  "winner": "Веса SLSQP",
+  "selection_year": 2024,
+  "selected_rule": {
+    "kind": "weighted",
+    "weights": {
+      "CatBoost": 0.17342990731409447,
+      "XGBoost": 0.10200205958640449,
+      "MLP": 0.016787403198387795,
+      "TabM": 0.33883280804767046,
+      "LightGBM": 0.09442251209161408,
+      "ExtraTrees": 0.0,
+      "RandomForest": 2.703772306436431e-17,
+      "CB_recent": 0.028167473228190562,
+      "CB_second": 0.1877191335851458,
+      "CB_history": 0.05863870294849223
+    }
+  },
+  "initial": {
+    "CatBoost": {
+      "iterations": 665,
+      "depth": 7,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 8,
+      "random_strength": 1.0
+    },
+    "XGBoost": {
+      "max_depth": 6,
+      "n_estimators": 280,
+      "learning_rate": 0.065,
+      "min_child_weight": 60,
+      "reg_lambda": 12.0,
+      "subsample": 0.82,
+      "colsample_bytree": 0.75
+    },
+    "MLP": {
+      "layers": "96,32",
+      "alpha": 0.1,
+      "learning_rate_init": 0.001,
+      "batch_size": 1024,
+      "epochs": 9
+    },
+    "TabM": {
+      "n_blocks": 2,
+      "d_block": 64,
+      "dropout": 0.15,
+      "k": 4,
+      "lr": 0.002,
+      "weight_decay": 0.01,
+      "batch_size": 1024,
+      "epochs": 18
+    },
+    "LightGBM": {
+      "n_estimators": 280,
+      "learning_rate": 0.06,
+      "num_leaves": 24,
+      "min_child_samples": 100,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 5.0
+    },
+    "ExtraTrees": {
+      "n_estimators": 100,
+      "min_samples_leaf": 40,
+      "max_depth": 19,
+      "max_features": 0.12
+    },
+    "RandomForest": {
+      "n_estimators": 100,
+      "min_samples_leaf": 40,
+      "max_depth": 19,
+      "max_features": 0.12
+    }
+  },
+  "best_params": {
+    "CatBoost": {
+      "key": "expanded",
+      "params": {
+        "depth": 7,
+        "iterations": 839,
+        "learning_rate": 0.04072430985293717,
+        "l2_leaf_reg": 19.102026177346904,
+        "random_strength": 1.995566400434638
+      }
+    },
+    "XGBoost": {
+      "key": "form",
+      "params": {
+        "max_depth": 8,
+        "n_estimators": 361,
+        "learning_rate": 0.030578506526606968,
+        "min_child_weight": 27,
+        "reg_lambda": 2.032783896114354,
+        "subsample": 0.875661859341599,
+        "colsample_bytree": 0.7253580136080906
+      }
+    },
+    "MLP": {
+      "key": "form",
+      "params": {
+        "batch_size": 1024,
+        "layers": "128,64",
+        "alpha": 0.06311738253108605,
+        "learning_rate_init": 0.0004538464825228052,
+        "epochs": 5
+      }
+    },
+    "TabM": {
+      "key": "full",
+      "params": {
+        "batch_size": 2048,
+        "n_blocks": 2,
+        "d_block": 96,
+        "dropout": 0.09184815819561255,
+        "k": 8,
+        "lr": 0.003048919554765756,
+        "weight_decay": 0.0003972110727381916,
+        "epochs": 13
+      }
+    },
+    "LightGBM": {
+      "key": "form",
+      "params": {
+        "n_estimators": 480,
+        "learning_rate": 0.045030949847266695,
+        "num_leaves": 22,
+        "min_child_samples": 171,
+        "colsample_bytree": 0.5500019898769408,
+        "reg_lambda": 18.877168465422532
+      }
+    },
+    "ExtraTrees": {
+      "key": "full",
+      "params": {
+        "n_estimators": 106,
+        "min_samples_leaf": 15,
+        "max_depth": 21,
+        "max_features": 0.15092445544804134
+      }
+    },
+    "RandomForest": {
+      "key": "full",
+      "params": {
+        "n_estimators": 130,
+        "min_samples_leaf": 38,
+        "max_depth": 18,
+        "max_features": 0.1848456988888211
+      }
+    }
+  },
+  "rules": {
+    "Простое среднее": {
+      "kind": "mean",
+      "weights": {
+        "CatBoost": 0.1,
+        "XGBoost": 0.1,
+        "MLP": 0.1,
+        "TabM": 0.1,
+        "LightGBM": 0.1,
+        "ExtraTrees": 0.1,
+        "RandomForest": 0.1,
+        "CB_recent": 0.1,
+        "CB_second": 0.1,
+        "CB_history": 0.1
+      }
+    },
+    "Перебор": {
+      "kind": "mean",
+      "weights": {
+        "CatBoost": 0.25,
+        "TabM": 0.25,
+        "LightGBM": 0.25,
+        "CB_second": 0.25
+      }
+    },
+    "Веса SLSQP": {
+      "kind": "weighted",
+      "weights": {
+        "CatBoost": 0.17342990731409447,
+        "XGBoost": 0.10200205958640449,
+        "MLP": 0.016787403198387795,
+        "TabM": 0.33883280804767046,
+        "LightGBM": 0.09442251209161408,
+        "ExtraTrees": 0.0,
+        "RandomForest": 2.703772306436431e-17,
+        "CB_recent": 0.028167473228190562,
+        "CB_second": 0.1877191335851458,
+        "CB_history": 0.05863870294849223
+      }
+    },
+    "Стэкинг": {
+      "kind": "stack",
+      "weights": {
+        "CatBoost": 0.2177591335019265,
+        "XGBoost": 0.1599691337899341,
+        "MLP": 0.04441942050846121,
+        "TabM": 0.2933564746097622,
+        "LightGBM": 0.1689438724548338,
+        "ExtraTrees": -0.13708344656189633,
+        "RandomForest": -0.20837456005139132,
+        "CB_recent": 0.08378510627903929,
+        "CB_second": 0.23037032105681562,
+        "CB_history": 0.09282356352322137
+      },
+      "intercept": 0.01527835659037175
+    },
+    "Калибровка": {
+      "kind": "stack",
+      "weights": {
+        "CatBoost": 0.2177591335019265,
+        "XGBoost": 0.1599691337899341,
+        "MLP": 0.04441942050846121,
+        "TabM": 0.2933564746097622,
+        "LightGBM": 0.1689438724548338,
+        "ExtraTrees": -0.13708344656189633,
+        "RandomForest": -0.20837456005139132,
+        "CB_recent": 0.08378510627903929,
+        "CB_second": 0.23037032105681562,
+        "CB_history": 0.09282356352322137
+      },
+      "intercept": 0.01527835659037175,
+      "calibration": [
+        0.060506839076126945,
+        0.9391024317458628
+      ]
+    }
+  },
+  "thresholds": {
+    "Без прибавки": 0.48,
+    "до 2.5%": 0.479,
+    "2.5-5%": 0.48,
+    "5-7.5%": 0.476,
+    "7.5-10%": 0.481,
+    "свыше 10%": 0.442,
+    "Нет данных": 0.5
+  },
+  "calibration_source": "Стэкинг",
+  "seed": 42,
+  "catboost": {
+    "loss_function": "Logloss",
+    "eval_metric": "Logloss",
+    "random_seed": 42,
+    "one_hot_max_size": 255,
+    "thread_count": 8,
+    "verbose": false,
+    "allow_writing_files": false,
+    "border_count": 64,
+    "bootstrap_type": "Bernoulli",
+    "subsample": 0.82,
+    "rsm": 0.8
+  }
+}

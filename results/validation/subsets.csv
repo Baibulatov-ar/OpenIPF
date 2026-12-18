@@ -1,0 +1,1024 @@
+size,models,loss
+4,"CatBoost, TabM, LightGBM, CB_second",0.6085762797777865
+4,"CatBoost, XGBoost, TabM, CB_second",0.6085785808262374
+4,"TabM, LightGBM, CB_recent, CB_second",0.608611173013417
+5,"CatBoost, TabM, LightGBM, CB_second, CB_history",0.6086125230827776
+5,"CatBoost, XGBoost, TabM, CB_second, CB_history",0.608614008651634
+3,"TabM, LightGBM, CB_second",0.6086147066429506
+3,"CatBoost, TabM, CB_second",0.6086154503445338
+5,"CatBoost, XGBoost, TabM, CB_recent, CB_second",0.6086167822360532
+4,"XGBoost, TabM, CB_recent, CB_second",0.6086171354184627
+5,"CatBoost, TabM, LightGBM, CB_recent, CB_second",0.6086190162551727
+4,"TabM, LightGBM, CB_second, CB_history",0.6086230706301633
+5,"CatBoost, XGBoost, TabM, LightGBM, CB_second",0.6086269703436351
+4,"XGBoost, TabM, CB_second, CB_history",0.6086350462042717
+3,"XGBoost, TabM, CB_second",0.6086358842430776
+3,"CatBoost, XGBoost, TabM",0.6086378028814016
+6,"CatBoost, XGBoost, TabM, LightGBM, CB_second, CB_history",0.6086385910530755
+6,"CatBoost, XGBoost, TabM, LightGBM, CB_recent, CB_second",0.6086398175274728
+5,"TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086430973005383
+5,"XGBoost, TabM, CB_recent, CB_second, CB_history",0.6086468990277428
+4,"CatBoost, XGBoost, TabM, CB_recent",0.6086477449453002
+5,"XGBoost, TabM, LightGBM, CB_recent, CB_second",0.6086488314021146
+6,"CatBoost, XGBoost, TabM, CB_recent, CB_second, CB_history",0.6086493744763548
+3,"CatBoost, TabM, LightGBM",0.6086496017603772
+6,"CatBoost, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086509544724601
+4,"CatBoost, TabM, CB_second, CB_history",0.608650959404814
+4,"CatBoost, XGBoost, TabM, CB_history",0.6086537841452683
+7,"CatBoost, XGBoost, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086573842510569
+6,"XGBoost, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086594645971051
+4,"CatBoost, TabM, LightGBM, CB_recent",0.6086601055232242
+4,"CatBoost, TabM, LightGBM, CB_history",0.6086601985271517
+5,"XGBoost, TabM, LightGBM, CB_second, CB_history",0.608661300045693
+4,"CatBoost, TabM, CB_recent, CB_second",0.608662436118803
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_recent, CB_second",0.6086667276688259
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086709357303126
+6,"CatBoost, XGBoost, MLP, TabM, CB_recent, CB_second",0.6086715727876485
+6,"CatBoost, MLP, TabM, LightGBM, CB_recent, CB_second",0.6086756088815757
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_second, CB_history",0.6086760672669145
+5,"CatBoost, XGBoost, TabM, CB_recent, CB_history",0.6086777758022363
+7,"CatBoost, XGBoost, MLP, TabM, CB_recent, CB_second, CB_history",0.6086781123962879
+4,"XGBoost, TabM, LightGBM, CB_second",0.6086794711662343
+7,"CatBoost, MLP, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086810758300009
+6,"CatBoost, XGBoost, MLP, TabM, CB_second, CB_history",0.6086835525252214
+6,"CatBoost, MLP, TabM, LightGBM, CB_second, CB_history",0.608684933307798
+3,"TabM, CB_recent, CB_second",0.6086853295364831
+5,"CatBoost, TabM, LightGBM, CB_recent, CB_history",0.6086856458737171
+6,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_second",0.6086865471546273
+7,"XGBoost, MLP, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6086896749599491
+5,"CatBoost, XGBoost, TabM, LightGBM, CB_recent",0.6086897855282638
+3,"XGBoost, TabM, CB_recent",0.6086934749721141
+5,"CatBoost, TabM, CB_recent, CB_second, CB_history",0.6086937154812103
+5,"CatBoost, XGBoost, TabM, LightGBM, CB_history",0.608694656512267
+6,"CatBoost, XGBoost, TabM, LightGBM, CB_recent, CB_history",0.60869571691131
+5,"CatBoost, XGBoost, MLP, TabM, CB_second",0.6086966058626747
+4,"XGBoost, TabM, CB_recent, CB_history",0.6086978876087537
+3,"TabM, LightGBM, CB_recent",0.6086983485904388
+5,"CatBoost, MLP, TabM, LightGBM, CB_second",0.6086986545281273
+6,"XGBoost, MLP, TabM, LightGBM, CB_recent, CB_second",0.6086993322344697
+4,"TabM, LightGBM, CB_recent, CB_history",0.6087005067465433
+4,"TabM, CB_recent, CB_second, CB_history",0.6087032030257363
+6,"MLP, TabM, LightGBM, CB_recent, CB_second, CB_history",0.6087038532886107
+6,"XGBoost, MLP, TabM, CB_recent, CB_second, CB_history",0.60870410282945
+3,"TabM, CB_second, CB_history",0.6087042262013115
+3,"CatBoost, TabM, CB_history",0.6087106728083849
+3,"CatBoost, TabM, CB_recent",0.6087127658821746
+4,"CatBoost, XGBoost, TabM, LightGBM",0.6087140379310944
+5,"MLP, TabM, LightGBM, CB_recent, CB_second",0.6087176037074209
+5,"XGBoost, MLP, TabM, CB_recent, CB_second",0.6087179306524817
+5,"XGBoost, TabM, LightGBM, CB_recent, CB_history",0.6087199595406503
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_recent, CB_history",0.6087218854313143
+6,"XGBoost, MLP, TabM, LightGBM, CB_second, CB_history",0.6087221394580767
+2,"CatBoost, TabM",0.6087231991544491
+6,"CatBoost, XGBoost, MLP, TabM, CB_recent, CB_history",0.6087331207293042
+6,"CatBoost, MLP, TabM, CB_recent, CB_second, CB_history",0.6087333051253484
+6,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_recent",0.6087354203697348
+4,"CatBoost, TabM, CB_recent, CB_history",0.6087362764944805
+3,"TabM, LightGBM, CB_history",0.6087385033343996
+4,"XGBoost, TabM, LightGBM, CB_recent",0.6087407871620599
+6,"CatBoost, MLP, TabM, LightGBM, CB_recent, CB_history",0.6087410457039981
+5,"CatBoost, MLP, TabM, CB_recent, CB_second",0.608742519966739
+3,"XGBoost, TabM, CB_history",0.6087448497452073
+5,"MLP, TabM, LightGBM, CB_second, CB_history",0.6087454757340782
+5,"CatBoost, XGBoost, MLP, TabM, CB_recent",0.6087485131429792
+5,"XGBoost, MLP, TabM, CB_second, CB_history",0.6087497702441409
+6,"CatBoost, XGBoost, MLP, TabM, LightGBM, CB_history",0.6087529940411277
+5,"CatBoost, MLP, TabM, CB_second, CB_history",0.6087549727159519
+5,"CatBoost, MLP, TabM, LightGBM, CB_recent",0.6087600237827505
+6,"XGBoost, MLP, TabM, LightGBM, CB_recent, CB_history",0.6087681220373254
+5,"XGBoost, MLP, TabM, LightGBM, CB_second",0.6087692753923913
+4,"XGBoost, TabM, LightGBM, CB_history",0.6087711056493684
+5,"CatBoost, XGBoost, MLP, TabM, CB_history",0.608772850182679
+2,"TabM, CB_second",0.6087796389990169
+5,"CatBoost, MLP, TabM, LightGBM, CB_history",0.6087804252462208
+5,"MLP, TabM, CB_recent, CB_second, CB_history",0.6087851928303804
+3,"TabM, CB_recent, CB_history",0.6087906501006929
+5,"XGBoost, MLP, TabM, CB_recent, CB_history",0.6087976211716991
+5,"CatBoost, XGBoost, MLP, TabM, LightGBM",0.6088026136039272
+5,"MLP, TabM, LightGBM, CB_recent, CB_history",0.6088027430845636
+4,"CatBoost, MLP, TabM, CB_second",0.6088060268634609
+5,"XGBoost, MLP, TabM, LightGBM, CB_recent",0.6088161136864568
+5,"CatBoost, MLP, TabM, CB_recent, CB_history",0.6088173648098005
+4,"MLP, TabM, LightGBM, CB_second",0.6088181774769127
+4,"XGBoost, MLP, TabM, CB_second",0.6088247323420126
+4,"MLP, TabM, CB_recent, CB_second",0.6088402722452227
+4,"CatBoost, XGBoost, MLP, TabM",0.6088434062458418
+2,"TabM, CB_recent",0.6088515433126592
+4,"CatBoost, MLP, TabM, LightGBM",0.6088555588521442
+5,"XGBoost, MLP, TabM, LightGBM, CB_history",0.6088564285980704
+7,"CatBoost, XGBoost, MLP, LightGBM, CB_recent, CB_second, CB_history",0.6088614469080336
+4,"XGBoost, MLP, TabM, CB_recent",0.6088691648907211
+4,"CatBoost, MLP, TabM, CB_recent",0.6088730432176173
+4,"MLP, TabM, LightGBM, CB_recent",0.6088773932887741
+6,"CatBoost, XGBoost, MLP, LightGBM, CB_recent, CB_second",0.6088801883340976
+4,"MLP, TabM, CB_second, CB_history",0.6088824195852827
+6,"CatBoost, XGBoost, MLP, CB_recent, CB_second, CB_history",0.6088922543695109
+6,"CatBoost, MLP, LightGBM, CB_recent, CB_second, CB_history",0.608892520313146
+3,"XGBoost, TabM, LightGBM",0.6088937100111096
+2,"TabM, LightGBM",0.6088943233087524
+6,"CatBoost, XGBoost, MLP, LightGBM, CB_second, CB_history",0.608894455263159
+4,"CatBoost, MLP, TabM, CB_history",0.6089036168668295
+2,"XGBoost, TabM",0.6089073835879583
+6,"CatBoost, XGBoost, LightGBM, CB_recent, CB_second, CB_history",0.6089083419690334
+6,"XGBoost, MLP, LightGBM, CB_recent, CB_second, CB_history",0.6089088105385382
+5,"CatBoost, XGBoost, MLP, CB_recent, CB_second",0.6089127308229478
+5,"CatBoost, MLP, LightGBM, CB_recent, CB_second",0.6089131209209994
+9,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6089237210202384
+5,"CatBoost, MLP, LightGBM, CB_second, CB_history",0.6089287146096106
+5,"CatBoost, XGBoost, LightGBM, CB_recent, CB_second",0.6089303360562365
+4,"XGBoost, MLP, TabM, CB_history",0.6089310242639432
+5,"CatBoost, XGBoost, LightGBM, CB_second, CB_history",0.6089310456075283
+5,"CatBoost, XGBoost, MLP, CB_second, CB_history",0.6089321824606286
+4,"MLP, TabM, LightGBM, CB_history",0.6089326962190129
+5,"CatBoost, LightGBM, CB_recent, CB_second, CB_history",0.6089359990561918
+2,"TabM, CB_history",0.6089382302979771
+5,"CatBoost, XGBoost, CB_recent, CB_second, CB_history",0.6089392811725124
+5,"CatBoost, XGBoost, MLP, LightGBM, CB_second",0.6089416256028682
+4,"CatBoost, LightGBM, CB_second, CB_history",0.6089421822266237
+4,"MLP, TabM, CB_recent, CB_history",0.6089432743501644
+6,"CatBoost, XGBoost, MLP, LightGBM, CB_recent, CB_history",0.608943552515498
+4,"CatBoost, LightGBM, CB_recent, CB_second",0.6089485148825194
+5,"MLP, LightGBM, CB_recent, CB_second, CB_history",0.6089500169898794
+4,"CatBoost, XGBoost, CB_second, CB_history",0.6089532571930136
+4,"CatBoost, XGBoost, CB_recent, CB_second",0.6089537028840136
+5,"XGBoost, MLP, LightGBM, CB_recent, CB_second",0.6089539544776402
+5,"XGBoost, LightGBM, CB_recent, CB_second, CB_history",0.6089551577749718
+5,"XGBoost, MLP, CB_recent, CB_second, CB_history",0.6089557955984446
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6089565471004574
+8,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6089572070653768
+8,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.608959048940096
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6089604573905328
+8,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6089605822684837
+3,"CatBoost, LightGBM, CB_second",0.6089692346266534
+8,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6089709089779992
+9,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6089799880733666
+4,"LightGBM, CB_recent, CB_second, CB_history",0.6089807690523918
+4,"CatBoost, XGBoost, LightGBM, CB_second",0.6089813826614088
+5,"CatBoost, XGBoost, MLP, CB_recent, CB_history",0.6089843128980044
+4,"CatBoost, MLP, LightGBM, CB_second",0.6089863873418269
+3,"CatBoost, XGBoost, CB_second",0.608988914997027
+5,"XGBoost, MLP, LightGBM, CB_second, CB_history",0.6089889243858353
+5,"CatBoost, MLP, LightGBM, CB_recent, CB_history",0.6089904422945907
+5,"CatBoost, MLP, CB_recent, CB_second, CB_history",0.6089914992237565
+4,"CatBoost, XGBoost, MLP, CB_second",0.6089917250312861
+7,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6089923336338082
+5,"CatBoost, XGBoost, MLP, LightGBM, CB_recent",0.6089928267794782
+7,"CatBoost, XGBoost, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6089938510556383
+5,"CatBoost, XGBoost, LightGBM, CB_recent, CB_history",0.6089944563464862
+4,"XGBoost, CB_recent, CB_second, CB_history",0.6089953818548225
+7,"CatBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6089964472875323
+7,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6089971636968632
+7,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_recent, CB_second",0.6089975436485393
+4,"XGBoost, MLP, TabM, LightGBM",0.609000564829392
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6090007690345702
+7,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6090019261172142
+7,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_second, CB_history",0.6090021642505012
+8,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090034941874705
+7,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6090045965550492
+4,"XGBoost, LightGBM, CB_recent, CB_second",0.6090061615070053
+4,"MLP, LightGBM, CB_recent, CB_second",0.6090065605248237
+7,"XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6090076793479055
+3,"LightGBM, CB_recent, CB_second",0.6090147482982382
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_second",0.6090147995756607
+4,"XGBoost, MLP, CB_recent, CB_second",0.6090155502470702
+7,"XGBoost, MLP, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6090172707080612
+7,"MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6090185001333244
+5,"CatBoost, XGBoost, MLP, LightGBM, CB_history",0.6090202113649135
+4,"CatBoost, XGBoost, CB_recent, CB_history",0.6090232097536328
+8,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090235539283102
+7,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6090241863811643
+4,"CatBoost, LightGBM, CB_recent, CB_history",0.609027046531231
+8,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090284448346193
+4,"XGBoost, LightGBM, CB_second, CB_history",0.6090293810425345
+6,"CatBoost, XGBoost, TabM, RandomForest, CB_second, CB_history",0.609031793679079
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6090324086008168
+6,"CatBoost, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6090326512410787
+7,"CatBoost, MLP, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6090335338030581
+5,"XGBoost, MLP, LightGBM, CB_recent, CB_history",0.6090359571831736
+7,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6090365003447478
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6090375458422351
+6,"CatBoost, XGBoost, TabM, RandomForest, CB_recent, CB_second",0.6090389261264516
+3,"XGBoost, CB_recent, CB_second",0.6090407777279955
+7,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6090410628963989
+3,"LightGBM, CB_second, CB_history",0.6090422983310178
+6,"CatBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6090424064303596
+4,"CatBoost, XGBoost, MLP, CB_recent",0.6090425236046967
+4,"CatBoost, MLP, CB_recent, CB_second",0.6090439490842396
+8,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090441855913268
+7,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_recent, CB_history",0.6090453817675147
+7,"CatBoost, XGBoost, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090456577721656
+4,"CatBoost, XGBoost, LightGBM, CB_recent",0.6090500554913069
+7,"CatBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090502235802746
+4,"CatBoost, MLP, LightGBM, CB_recent",0.6090523546621424
+7,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6090526248064666
+4,"MLP, LightGBM, CB_second, CB_history",0.6090532413678066
+6,"TabM, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6090538397972427
+6,"XGBoost, TabM, RandomForest, CB_recent, CB_second, CB_history",0.609054595906904
+6,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_second",0.609054659954374
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent",0.6090575118571723
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6090580827401517
+4,"CatBoost, CB_recent, CB_second, CB_history",0.6090582890088817
+3,"CatBoost, XGBoost, CB_recent",0.6090588345401912
+4,"CatBoost, XGBoost, LightGBM, CB_history",0.6090612849310754
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6090613982144453
+3,"CatBoost, LightGBM, CB_recent",0.6090660190405461
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest, CB_history",0.6090660530236346
+4,"CatBoost, MLP, CB_second, CB_history",0.6090667104947954
+7,"XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6090685035491047
+4,"XGBoost, MLP, CB_second, CB_history",0.6090685133996736
+6,"XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6090697627783591
+6,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_second",0.6090717438577377
+3,"CatBoost, LightGBM, CB_history",0.6090722544317897
+6,"XGBoost, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6090729050672087
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6090735450509943
+6,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_second",0.6090750295884624
+3,"CatBoost, XGBoost, CB_history",0.6090759219267884
+7,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.609077213372045
+3,"XGBoost, CB_second, CB_history",0.6090792489938717
+6,"CatBoost, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6090798166766533
+4,"CatBoost, XGBoost, MLP, CB_history",0.6090837009221675
+6,"CatBoost, XGBoost, TabM, RandomForest, CB_recent, CB_history",0.6090852223568183
+6,"XGBoost, MLP, TabM, RandomForest, CB_recent, CB_second",0.6090864816977255
+3,"MLP, TabM, CB_second",0.6090869010212712
+4,"CatBoost, MLP, LightGBM, CB_history",0.6090872798404324
+6,"MLP, TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6090881237308807
+3,"CatBoost, CB_second, CB_history",0.6090890282954272
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second",0.6090902455095898
+4,"XGBoost, LightGBM, CB_recent, CB_history",0.6090915140380141
+6,"CatBoost, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6090926008485503
+3,"CatBoost, MLP, TabM",0.6090937597143499
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_second, CB_history",0.6090964550338495
+6,"CatBoost, MLP, TabM, RandomForest, CB_recent, CB_second",0.609096569347721
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6090965840057073
+6,"CatBoost, MLP, TabM, RandomForest, CB_second, CB_history",0.6090995821071253
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6091008169048545
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6091012228583863
+6,"MLP, TabM, LightGBM, RandomForest, CB_second, CB_history",0.6091014996597154
+3,"CatBoost, CB_recent, CB_second",0.609102511987206
+6,"XGBoost, MLP, TabM, RandomForest, CB_second, CB_history",0.60910257533595
+4,"MLP, CB_recent, CB_second, CB_history",0.609104726611108
+6,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_history",0.6091053943774482
+7,"XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091066202300917
+4,"XGBoost, MLP, LightGBM, CB_second",0.609107189884099
+6,"CatBoost, XGBoost, TabM, LightGBM, RandomForest, CB_recent",0.6091074305353615
+5,"CatBoost, XGBoost, TabM, RandomForest, CB_second",0.6091084035282887
+5,"CatBoost, TabM, LightGBM, RandomForest, CB_second",0.6091095643446596
+7,"MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091097727153764
+6,"CatBoost, XGBoost, TabM, ExtraTrees, CB_second, CB_history",0.609112749088353
+4,"MLP, LightGBM, CB_recent, CB_history",0.6091127897836851
+4,"XGBoost, MLP, CB_recent, CB_history",0.6091130208682692
+7,"CatBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091156114253745
+6,"CatBoost, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6091162098435096
+6,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_recent",0.6091169973287843
+6,"CatBoost, XGBoost, TabM, ExtraTrees, CB_recent, CB_second",0.6091178639117918
+6,"MLP, TabM, RandomForest, CB_recent, CB_second, CB_history",0.6091205017412991
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second",0.609121359463349
+6,"XGBoost, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6091229551669433
+6,"CatBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.609123978371653
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6091258226103935
+6,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_recent",0.6091268622624969
+3,"LightGBM, CB_recent, CB_history",0.609127588234813
+6,"CatBoost, XGBoost, MLP, TabM, RandomForest, CB_history",0.6091280004059004
+6,"XGBoost, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091289194040989
+6,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_second",0.6091302095410669
+6,"TabM, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091307576712968
+5,"TabM, LightGBM, RandomForest, CB_second, CB_history",0.6091315537272873
+5,"TabM, LightGBM, RandomForest, CB_recent, CB_second",0.6091316996720748
+5,"XGBoost, TabM, RandomForest, CB_recent, CB_second",0.6091328608799339
+4,"CatBoost, MLP, CB_recent, CB_history",0.6091341161836065
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_history",0.6091341175115313
+6,"CatBoost, MLP, TabM, LightGBM, RandomForest, CB_history",0.6091351628409161
+8,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6091361572930337
+5,"XGBoost, TabM, RandomForest, CB_second, CB_history",0.6091365885428754
+5,"CatBoost, TabM, RandomForest, CB_second, CB_history",0.6091368437848875
+3,"XGBoost, CB_recent, CB_history",0.6091379185102086
+4,"CatBoost, XGBoost, MLP, LightGBM",0.6091387576273136
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6091396988087673
+3,"MLP, TabM, CB_recent",0.6091410801994438
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6091432950547158
+6,"CatBoost, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091442036644664
+6,"XGBoost, MLP, TabM, RandomForest, CB_recent, CB_history",0.6091451969740945
+4,"XGBoost, MLP, LightGBM, CB_recent",0.6091502331318686
+6,"MLP, TabM, LightGBM, RandomForest, CB_recent, CB_history",0.6091506594382807
+5,"CatBoost, TabM, RandomForest, CB_recent, CB_second",0.6091515703554985
+6,"CatBoost, MLP, TabM, RandomForest, CB_recent, CB_history",0.6091521083116215
+6,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_second",0.6091522811590017
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent",0.6091585173670118
+6,"CatBoost, XGBoost, TabM, ExtraTrees, CB_recent, CB_history",0.6091586967895588
+6,"XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6091607789259342
+5,"CatBoost, XGBoost, TabM, RandomForest, CB_history",0.6091620580788099
+6,"CatBoost, XGBoost, MLP, TabM, LightGBM, RandomForest",0.6091627758910133
+3,"CB_recent, CB_second, CB_history",0.6091656903762165
+5,"CatBoost, XGBoost, TabM, RandomForest, CB_recent",0.6091657420880652
+6,"XGBoost, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6091658912162017
+2,"CatBoost, CB_second",0.6091669783034852
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_history",0.6091685932639687
+6,"CatBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6091686931549928
+5,"CatBoost, TabM, LightGBM, RandomForest, CB_history",0.6091688161282108
+5,"TabM, RandomForest, CB_recent, CB_second, CB_history",0.6091701087487268
+2,"CatBoost, LightGBM",0.609170756170755
+6,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_recent",0.6091721296170484
+3,"XGBoost, LightGBM, CB_second",0.609172791288473
+2,"LightGBM, CB_second",0.6091729824564601
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6091747548554418
+5,"CatBoost, TabM, LightGBM, RandomForest, CB_recent",0.6091763412835645
+2,"CatBoost, XGBoost",0.6091771403804941
+5,"XGBoost, TabM, LightGBM, RandomForest, CB_second",0.6091846159681484
+3,"CatBoost, CB_recent, CB_history",0.6091878228390004
+3,"XGBoost, MLP, TabM",0.6091895556549662
+5,"XGBoost, TabM, RandomForest, CB_recent, CB_history",0.6091901422331367
+3,"MLP, TabM, LightGBM",0.6091932820138127
+6,"XGBoost, MLP, TabM, LightGBM, RandomForest, CB_history",0.609193675087305
+5,"TabM, LightGBM, RandomForest, CB_recent, CB_history",0.609194484220755
+8,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6091967648873049
+6,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_history",0.6091974732880518
+6,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, CB_recent",0.609197570840599
+3,"CatBoost, XGBoost, LightGBM",0.6091983839105936
+7,"CatBoost, XGBoost, MLP, RandomForest, CB_recent, CB_second, CB_history",0.6091996045835671
+7,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second",0.6092010960735805
+7,"CatBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6092012295658498
+5,"CatBoost, TabM, RandomForest, CB_recent, CB_history",0.6092045649573201
+3,"CatBoost, MLP, CB_second",0.6092058552684642
+7,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_second, CB_history",0.6092074360671411
+6,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_second",0.6092079887816544
+6,"XGBoost, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6092083091964788
+5,"CatBoost, MLP, TabM, RandomForest, CB_second",0.6092110417164613
+6,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second",0.6092138530691023
+6,"XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second",0.6092160953441771
+4,"XGBoost, MLP, LightGBM, CB_history",0.6092162443613417
+6,"CatBoost, MLP, TabM, ExtraTrees, CB_recent, CB_second",0.6092163982936362
+7,"XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6092180613933759
+5,"CatBoost, XGBoost, TabM, LightGBM, RandomForest",0.6092202757727534
+6,"MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6092203077358173
+6,"CatBoost, MLP, TabM, ExtraTrees, CB_second, CB_history",0.6092215107349336
+10,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6092268290197134
+3,"XGBoost, LightGBM, CB_recent",0.6092292141465202
+3,"MLP, LightGBM, CB_second",0.6092298800494804
+5,"MLP, TabM, LightGBM, RandomForest, CB_second",0.6092308347696077
+5,"XGBoost, MLP, TabM, RandomForest, CB_second",0.6092324161582358
+5,"MLP, TabM, RandomForest, CB_recent, CB_second",0.6092327354320907
+6,"XGBoost, MLP, TabM, ExtraTrees, CB_second, CB_history",0.609234282860758
+7,"CatBoost, XGBoost, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6092344149353713
+6,"MLP, TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6092357392386636
+6,"MLP, TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6092357550979965
+5,"CatBoost, XGBoost, TabM, ExtraTrees, CB_second",0.6092366142364813
+5,"XGBoost, TabM, LightGBM, RandomForest, CB_recent",0.6092371965974905
+3,"MLP, TabM, CB_history",0.6092382380251874
+5,"CatBoost, TabM, LightGBM, ExtraTrees, CB_second",0.6092414219838784
+2,"LightGBM, CB_recent",0.6092431633828562
+5,"CatBoost, TabM, ExtraTrees, CB_second, CB_history",0.6092443295024879
+6,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_recent",0.6092458248474732
+5,"XGBoost, TabM, LightGBM, RandomForest, CB_history",0.609248356505999
+3,"MLP, CB_recent, CB_second",0.6092500727785972
+7,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_history",0.6092503982697425
+5,"MLP, TabM, RandomForest, CB_second, CB_history",0.6092510922011438
+5,"XGBoost, TabM, ExtraTrees, CB_recent, CB_second",0.6092517089429051
+3,"CatBoost, XGBoost, MLP",0.6092526900985418
+5,"TabM, LightGBM, ExtraTrees, CB_recent, CB_second",0.6092541835460361
+5,"CatBoost, TabM, ExtraTrees, CB_recent, CB_second",0.6092562872238624
+2,"XGBoost, CB_second",0.6092563680166557
+5,"TabM, LightGBM, ExtraTrees, CB_second, CB_history",0.6092567263279923
+3,"XGBoost, MLP, CB_second",0.6092568875043005
+5,"CatBoost, XGBoost, MLP, TabM, RandomForest",0.6092579839817285
+5,"XGBoost, TabM, ExtraTrees, CB_second, CB_history",0.6092581669504774
+6,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent",0.6092582704695082
+6,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, CB_history",0.609258869023452
+3,"CatBoost, MLP, LightGBM",0.6092598620362932
+4,"CatBoost, TabM, RandomForest, CB_second",0.6092625154767991
+2,"XGBoost, CB_recent",0.6092651030105901
+2,"CatBoost, CB_recent",0.6092657003491055
+6,"CatBoost, MLP, TabM, ExtraTrees, CB_recent, CB_history",0.6092666181051695
+5,"CatBoost, MLP, TabM, RandomForest, CB_recent",0.6092670995069431
+5,"TabM, ExtraTrees, CB_recent, CB_second, CB_history",0.6092681590592137
+5,"CatBoost, MLP, TabM, LightGBM, RandomForest",0.6092683413424712
+6,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, CB_history",0.6092685873789089
+6,"XGBoost, MLP, TabM, ExtraTrees, CB_recent, CB_history",0.6092693160298395
+3,"CatBoost, MLP, CB_recent",0.6092709278785712
+7,"CatBoost, XGBoost, MLP, ExtraTrees, CB_recent, CB_second, CB_history",0.6092724684256892
+5,"XGBoost, MLP, TabM, RandomForest, CB_recent",0.6092743025136864
+2,"CatBoost, CB_history",0.609274471668181
+7,"CatBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6092759594769396
+6,"MLP, TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6092773245746361
+5,"CatBoost, MLP, TabM, RandomForest, CB_history",0.6092782474414594
+6,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_second",0.6092783719019463
+7,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6092783965140776
+4,"TabM, LightGBM, RandomForest, CB_second",0.6092811719780865
+3,"XGBoost, MLP, CB_recent",0.6092814033594544
+3,"MLP, LightGBM, CB_recent",0.6092815908632933
+6,"CatBoost, XGBoost, MLP, RandomForest, CB_recent, CB_second",0.6092817439937196
+5,"MLP, TabM, LightGBM, RandomForest, CB_recent",0.6092821883310109
+5,"CatBoost, XGBoost, TabM, ExtraTrees, CB_history",0.6092824149270113
+5,"CatBoost, XGBoost, TabM, ExtraTrees, CB_recent",0.6092834326499328
+6,"CatBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second",0.6092839029774315
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second",0.609286341556733
+2,"CB_recent, CB_second",0.6092870247163747
+4,"XGBoost, TabM, RandomForest, CB_second",0.6092891700529955
+3,"XGBoost, LightGBM, CB_history",0.6092891775119338
+6,"CatBoost, MLP, LightGBM, RandomForest, CB_second, CB_history",0.6092892062527315
+6,"CatBoost, XGBoost, MLP, RandomForest, CB_second, CB_history",0.6092897145954423
+5,"CatBoost, TabM, LightGBM, ExtraTrees, CB_history",0.6092928185670959
+9,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6092937328716024
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_second, CB_history",0.6092942219320906
+9,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6092959283364804
+5,"CatBoost, TabM, LightGBM, ExtraTrees, CB_recent",0.6092976968928019
+7,"XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6092999271946327
+4,"TabM, RandomForest, CB_second, CB_history",0.6093000450220513
+9,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6093003531928219
+5,"XGBoost, TabM, ExtraTrees, CB_recent, CB_history",0.6093009289873016
+4,"TabM, RandomForest, CB_recent, CB_second",0.6093012975264593
+5,"CatBoost, TabM, ExtraTrees, CB_recent, CB_history",0.6093015426423619
+5,"MLP, TabM, RandomForest, CB_recent, CB_history",0.609303471529422
+6,"MLP, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6093040417701862
+5,"XGBoost, MLP, TabM, RandomForest, CB_history",0.6093044616666065
+6,"XGBoost, MLP, RandomForest, CB_recent, CB_second, CB_history",0.6093061756651239
+5,"MLP, TabM, LightGBM, RandomForest, CB_history",0.6093083314291426
+9,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6093087136067212
+5,"TabM, LightGBM, ExtraTrees, CB_recent, CB_history",0.6093089035716254
+6,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees",0.6093100780907965
+6,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_second",0.6093101662437617
+9,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6093103715521954
+4,"CatBoost, XGBoost, TabM, RandomForest",0.6093115453306894
+6,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_recent",0.609312712202491
+9,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6093156924404223
+6,"CatBoost, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6093171252929964
+6,"CatBoost, XGBoost, RandomForest, CB_recent, CB_second, CB_history",0.6093174319929672
+6,"XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_second",0.6093187756075753
+6,"CatBoost, XGBoost, LightGBM, RandomForest, CB_second, CB_history",0.6093202896794923
+4,"CatBoost, TabM, LightGBM, RandomForest",0.6093220856401284
+6,"CatBoost, MLP, RandomForest, CB_recent, CB_second, CB_history",0.6093238583917199
+4,"CatBoost, TabM, RandomForest, CB_history",0.6093249389079758
+6,"CatBoost, XGBoost, LightGBM, RandomForest, CB_recent, CB_second",0.6093250399323819
+5,"XGBoost, TabM, LightGBM, ExtraTrees, CB_second",0.6093297667517634
+3,"MLP, CB_second, CB_history",0.609330270372725
+3,"CatBoost, MLP, CB_history",0.6093304939447771
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_history",0.6093316381846335
+6,"CatBoost, XGBoost, MLP, RandomForest, CB_recent, CB_history",0.6093352824059985
+6,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, CB_history",0.6093362799607602
+6,"XGBoost, LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6093371071924625
+6,"XGBoost, MLP, LightGBM, RandomForest, CB_second, CB_history",0.6093371720668799
+4,"CatBoost, TabM, RandomForest, CB_recent",0.6093376045126916
+6,"CatBoost, MLP, LightGBM, RandomForest, CB_recent, CB_history",0.6093414168227428
+4,"XGBoost, TabM, RandomForest, CB_recent",0.609342248665527
+9,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6093429975601309
+1,CatBoost,0.6093431411296107
+2,"CB_second, CB_history",0.6093443237136975
+2,"LightGBM, CB_history",0.6093452347290823
+4,"TabM, LightGBM, RandomForest, CB_recent",0.6093490006953858
+6,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_recent",0.6093550827034098
+4,"XGBoost, TabM, RandomForest, CB_history",0.609358568072245
+4,"TabM, LightGBM, RandomForest, CB_history",0.6093591105152425
+5,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees",0.609364169294462
+6,"CatBoost, XGBoost, MLP, LightGBM, RandomForest, CB_history",0.6093683184651866
+6,"CatBoost, XGBoost, ExtraTrees, CB_recent, CB_second, CB_history",0.609368871469892
+5,"XGBoost, MLP, TabM, LightGBM, RandomForest",0.6093692586065381
+4,"TabM, RandomForest, CB_recent, CB_history",0.6093694032814857
+6,"CatBoost, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6093710674009647
+5,"XGBoost, TabM, LightGBM, ExtraTrees, CB_recent",0.6093715712819793
+6,"CatBoost, XGBoost, LightGBM, RandomForest, CB_recent, CB_history",0.6093735791267975
+8,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6093744084779141
+8,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6093785853760013
+6,"XGBoost, MLP, LightGBM, RandomForest, CB_recent, CB_history",0.6093793692291516
+3,"MLP, CB_recent, CB_history",0.6093845692756106
+3,"MLP, LightGBM, CB_history",0.6093846719443168
+5,"XGBoost, TabM, LightGBM, ExtraTrees, CB_history",0.6093853481503695
+8,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6093882339883172
+6,"CatBoost, XGBoost, MLP, ExtraTrees, CB_recent, CB_second",0.6093891608897396
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_second, CB_history",0.609390529993754
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_recent, CB_second",0.6093933303183988
+8,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6093936425481741
+2,"XGBoost, CB_history",0.6093937667357507
+6,"CatBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second",0.6093938104851183
+8,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6093962951052551
+3,"XGBoost, MLP, CB_history",0.6093964730889326
+5,"CatBoost, MLP, TabM, ExtraTrees, CB_second",0.6093976889649501
+8,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6093985869827653
+6,"CatBoost, XGBoost, MLP, ExtraTrees, CB_second, CB_history",0.6093992004316117
+8,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6094003481653433
+6,"XGBoost, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6094007393022057
+6,"CatBoost, MLP, LightGBM, ExtraTrees, CB_second, CB_history",0.6094011468471978
+8,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6094041081282974
+8,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6094043541821124
+8,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6094082128717072
+6,"XGBoost, MLP, ExtraTrees, CB_recent, CB_second, CB_history",0.6094090388976006
+6,"MLP, LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6094093414807766
+5,"MLP, TabM, ExtraTrees, CB_recent, CB_second",0.6094099451475291
+8,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6094112930302065
+8,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6094113243374167
+6,"CatBoost, MLP, ExtraTrees, CB_recent, CB_second, CB_history",0.6094166795086754
+2,"CB_recent, CB_history",0.6094185070631166
+5,"CatBoost, LightGBM, RandomForest, CB_second, CB_history",0.6094225831417939
+5,"CatBoost, MLP, LightGBM, RandomForest, CB_second",0.6094253899896172
+5,"CatBoost, XGBoost, MLP, RandomForest, CB_second",0.6094262072857403
+8,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6094265247269397
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6094266470278669
+5,"CatBoost, XGBoost, RandomForest, CB_second, CB_history",0.609426925287672
+8,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6094301366673995
+5,"MLP, TabM, ExtraTrees, CB_second, CB_history",0.6094311945014269
+5,"XGBoost, MLP, TabM, ExtraTrees, CB_second",0.6094329289377215
+5,"CatBoost, LightGBM, RandomForest, CB_recent, CB_second",0.6094339764891364
+8,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6094344584472451
+5,"CatBoost, XGBoost, RandomForest, CB_recent, CB_second",0.609434514763759
+5,"MLP, TabM, LightGBM, ExtraTrees, CB_second",0.609434893320282
+6,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_second",0.6094362646629404
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_recent, CB_history",0.6094363469542153
+6,"CatBoost, XGBoost, MLP, ExtraTrees, CB_recent, CB_history",0.6094373671695553
+8,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.609437667635257
+6,"XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_second",0.6094382652349706
+5,"MLP, LightGBM, RandomForest, CB_recent, CB_second",0.6094382792947445
+5,"XGBoost, MLP, RandomForest, CB_recent, CB_second",0.6094414458842043
+8,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6094421545256952
+5,"CatBoost, MLP, TabM, ExtraTrees, CB_recent",0.6094433458311483
+6,"CatBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_history",0.6094459504857721
+5,"LightGBM, RandomForest, CB_recent, CB_second, CB_history",0.6094472877360028
+4,"CatBoost, TabM, ExtraTrees, CB_second",0.6094481467158767
+5,"CatBoost, MLP, RandomForest, CB_recent, CB_second",0.6094495245191408
+5,"XGBoost, RandomForest, CB_recent, CB_second, CB_history",0.6094539312781089
+5,"CatBoost, MLP, RandomForest, CB_second, CB_history",0.6094562693001723
+5,"CatBoost, MLP, TabM, ExtraTrees, CB_history",0.609457297103462
+5,"CatBoost, XGBoost, MLP, TabM, ExtraTrees",0.6094573704406782
+6,"XGBoost, MLP, LightGBM, ExtraTrees, CB_second, CB_history",0.6094586962968759
+5,"MLP, LightGBM, RandomForest, CB_second, CB_history",0.6094598663221985
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6094603762676174
+9,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6094629567621513
+5,"XGBoost, MLP, TabM, ExtraTrees, CB_recent",0.6094641295235104
+5,"CatBoost, XGBoost, LightGBM, RandomForest, CB_second",0.6094643822251237
+8,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6094650344718904
+5,"XGBoost, MLP, RandomForest, CB_second, CB_history",0.6094669752192395
+8,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6094698474820424
+5,"CatBoost, MLP, TabM, LightGBM, ExtraTrees",0.6094713019370865
+5,"CatBoost, XGBoost, MLP, RandomForest, CB_recent",0.6094721966986848
+4,"XGBoost, TabM, LightGBM, RandomForest",0.6094725281190844
+4,"TabM, ExtraTrees, CB_recent, CB_second",0.6094725893538562
+5,"MLP, TabM, ExtraTrees, CB_recent, CB_history",0.6094728797778036
+6,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_recent",0.6094737630848178
+4,"TabM, ExtraTrees, CB_second, CB_history",0.6094752910386966
+4,"MLP, TabM, RandomForest, CB_second",0.6094753074138489
+5,"MLP, TabM, LightGBM, ExtraTrees, CB_recent",0.6094755747219611
+5,"XGBoost, LightGBM, RandomForest, CB_recent, CB_second",0.6094802157548103
+5,"MLP, RandomForest, CB_recent, CB_second, CB_history",0.6094805498394733
+5,"CatBoost, MLP, LightGBM, RandomForest, CB_recent",0.6094810359714943
+5,"CatBoost, RandomForest, CB_recent, CB_second, CB_history",0.6094836760522798
+5,"CatBoost, XGBoost, RandomForest, CB_recent, CB_history",0.6094850013706175
+5,"XGBoost, LightGBM, RandomForest, CB_second, CB_history",0.6094873360700398
+6,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, CB_history",0.6094889827965916
+5,"CatBoost, LightGBM, RandomForest, CB_recent, CB_history",0.6094901965551636
+5,"CatBoost, XGBoost, MLP, RandomForest, CB_history",0.6094903720502874
+6,"XGBoost, MLP, LightGBM, ExtraTrees, CB_recent, CB_history",0.6094933155928111
+4,"TabM, LightGBM, ExtraTrees, CB_second",0.6094938063435502
+7,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6094941717688961
+5,"CatBoost, MLP, LightGBM, RandomForest, CB_history",0.6094952862397564
+4,"XGBoost, TabM, ExtraTrees, CB_second",0.6094964269886012
+5,"XGBoost, MLP, TabM, ExtraTrees, CB_history",0.6094970959113774
+7,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6094975360157245
+4,"CatBoost, TabM, ExtraTrees, CB_history",0.6094985658424857
+4,"CatBoost, MLP, TabM, RandomForest",0.6095005542665197
+7,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095015971298365
+5,"MLP, TabM, LightGBM, ExtraTrees, CB_history",0.6095044913521067
+7,"XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095061465999153
+7,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095069272546896
+4,"CatBoost, TabM, ExtraTrees, CB_recent",0.6095073856185339
+7,"TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095083176703445
+5,"XGBoost, MLP, RandomForest, CB_recent, CB_history",0.6095092035039601
+5,"XGBoost, MLP, LightGBM, RandomForest, CB_second",0.6095114054896515
+5,"MLP, LightGBM, RandomForest, CB_recent, CB_history",0.6095116681001507
+7,"CatBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095123908902726
+5,"CatBoost, MLP, RandomForest, CB_recent, CB_history",0.609512843586395
+5,"CatBoost, LightGBM, ExtraTrees, CB_second, CB_history",0.6095149799473041
+5,"CatBoost, XGBoost, ExtraTrees, CB_second, CB_history",0.6095158615419882
+4,"CatBoost, XGBoost, TabM, ExtraTrees",0.6095170161584959
+5,"CatBoost, XGBoost, ExtraTrees, CB_recent, CB_second",0.6095207359636373
+5,"CatBoost, XGBoost, LightGBM, RandomForest, CB_history",0.6095211923131698
+5,"CatBoost, XGBoost, LightGBM, RandomForest, CB_recent",0.609521594661125
+5,"CatBoost, LightGBM, ExtraTrees, CB_recent, CB_second",0.6095236959918744
+4,"MLP, TabM, RandomForest, CB_recent",0.6095266453001398
+4,"TabM, ExtraTrees, CB_recent, CB_history",0.6095282835742928
+5,"LightGBM, ExtraTrees, CB_recent, CB_second, CB_history",0.6095302882709767
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6095324443874551
+4,"CatBoost, TabM, LightGBM, ExtraTrees",0.6095330151868247
+4,"XGBoost, TabM, ExtraTrees, CB_recent",0.6095331288117132
+5,"XGBoost, ExtraTrees, CB_recent, CB_second, CB_history",0.6095335032076753
+7,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6095347778036061
+3,"XGBoost, MLP, LightGBM",0.6095358028846654
+7,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6095387465523145
+7,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095387582284862
+5,"XGBoost, LightGBM, RandomForest, CB_recent, CB_history",0.6095406185269117
+7,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6095429524231015
+5,"CatBoost, XGBoost, MLP, LightGBM, RandomForest",0.6095452696349021
+4,"TabM, LightGBM, ExtraTrees, CB_recent",0.6095453196713555
+5,"CatBoost, ExtraTrees, CB_recent, CB_second, CB_history",0.6095486682253886
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second",0.6095510426311157
+7,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6095523300676984
+7,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.609552424670231
+5,"XGBoost, MLP, LightGBM, RandomForest, CB_recent",0.6095526760905288
+4,"XGBoost, TabM, ExtraTrees, CB_history",0.6095532172672266
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6095561566002615
+7,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095570729009536
+4,"TabM, LightGBM, ExtraTrees, CB_history",0.6095591930783327
+7,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095609764296502
+7,"MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095628810302673
+5,"CatBoost, XGBoost, ExtraTrees, CB_recent, CB_history",0.6095634409821272
+4,"MLP, TabM, RandomForest, CB_history",0.609566313693974
+7,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6095664607770968
+4,"XGBoost, MLP, TabM, RandomForest",0.6095677390126791
+7,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6095683474995209
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6095687820463469
+8,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.609569011262332
+5,"CatBoost, LightGBM, ExtraTrees, CB_recent, CB_history",0.6095720957128985
+8,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095723663298207
+7,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6095725709540282
+4,"MLP, TabM, LightGBM, RandomForest",0.6095738852460162
+7,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6095768404669637
+5,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_second",0.6095771743522351
+3,"TabM, RandomForest, CB_second",0.6095802401086459
+5,"XGBoost, LightGBM, ExtraTrees, CB_recent, CB_second",0.6095836619777176
+5,"XGBoost, MLP, TabM, LightGBM, ExtraTrees",0.6095851076579272
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent",0.6095857089499662
+5,"XGBoost, MLP, LightGBM, RandomForest, CB_history",0.6095859429666403
+8,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6095868193694898
+8,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6095898905307527
+8,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095907900330269
+7,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_history",0.6095913709577603
+7,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6095923335351859
+5,"XGBoost, LightGBM, ExtraTrees, CB_second, CB_history",0.6095934345110429
+3,"CatBoost, TabM, RandomForest",0.6095936186377755
+8,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6095943607707753
+5,"CatBoost, MLP, ExtraTrees, CB_recent, CB_second",0.6095948243608632
+5,"CatBoost, XGBoost, MLP, ExtraTrees, CB_second",0.6095951833482339
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6095956623987207
+5,"CatBoost, MLP, LightGBM, ExtraTrees, CB_second",0.609597802476676
+7,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.609599147344248
+7,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6095993238438189
+5,"XGBoost, MLP, ExtraTrees, CB_recent, CB_second",0.6096010525076196
+5,"MLP, LightGBM, ExtraTrees, CB_recent, CB_second",0.6096012932139918
+5,"CatBoost, MLP, ExtraTrees, CB_second, CB_history",0.6096044440648469
+7,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.60960585160582
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.609608165709561
+4,"CatBoost, LightGBM, RandomForest, CB_second",0.6096164387234655
+5,"MLP, ExtraTrees, CB_recent, CB_second, CB_history",0.6096192897609181
+4,"CatBoost, XGBoost, RandomForest, CB_second",0.6096234123123925
+8,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6096238472965758
+5,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_recent",0.6096238523836912
+5,"MLP, LightGBM, ExtraTrees, CB_second, CB_history",0.609625693340576
+5,"CatBoost, XGBoost, LightGBM, ExtraTrees, CB_history",0.6096260384484561
+5,"XGBoost, MLP, ExtraTrees, CB_second, CB_history",0.609629449920498
+5,"CatBoost, XGBoost, MLP, ExtraTrees, CB_recent",0.6096307858857323
+5,"XGBoost, LightGBM, ExtraTrees, CB_recent, CB_history",0.609635928605791
+7,"CatBoost, XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest",0.6096383224688936
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6096403491727903
+4,"LightGBM, RandomForest, CB_recent, CB_second",0.6096418625151068
+5,"CatBoost, MLP, LightGBM, ExtraTrees, CB_recent",0.6096430351040837
+4,"LightGBM, RandomForest, CB_second, CB_history",0.6096457248579051
+3,"TabM, RandomForest, CB_recent",0.6096489125500321
+5,"CatBoost, MLP, ExtraTrees, CB_recent, CB_history",0.6096506347511641
+5,"CatBoost, XGBoost, MLP, ExtraTrees, CB_history",0.6096517194822927
+4,"XGBoost, RandomForest, CB_recent, CB_second",0.6096524210017378
+4,"CatBoost, RandomForest, CB_second, CB_history",0.6096524895131181
+7,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6096535672490918
+5,"CatBoost, MLP, LightGBM, ExtraTrees, CB_history",0.6096600176864891
+5,"XGBoost, MLP, ExtraTrees, CB_recent, CB_history",0.6096609985080912
+4,"XGBoost, RandomForest, CB_second, CB_history",0.609662408787893
+3,"TabM, RandomForest, CB_history",0.6096655062485669
+5,"MLP, LightGBM, ExtraTrees, CB_recent, CB_history",0.6096668145983806
+4,"CatBoost, RandomForest, CB_recent, CB_second",0.6096712212968574
+4,"CatBoost, MLP, RandomForest, CB_second",0.6096781239519162
+6,"CatBoost, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6096791214346653
+4,"CatBoost, XGBoost, RandomForest, CB_history",0.6096817604289105
+4,"CatBoost, XGBoost, RandomForest, CB_recent",0.6096834615208213
+4,"CatBoost, LightGBM, RandomForest, CB_history",0.6096837834219415
+6,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_second",0.6096852569701862
+6,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6096896304986164
+4,"CatBoost, LightGBM, RandomForest, CB_recent",0.6096915596222989
+6,"CatBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6096923318328822
+6,"XGBoost, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.609695303033063
+6,"TabM, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6096953262731788
+4,"RandomForest, CB_recent, CB_second, CB_history",0.6096954727449418
+6,"TabM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6096957745796086
+6,"XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6096958112018497
+5,"XGBoost, MLP, LightGBM, ExtraTrees, CB_second",0.6096973803944082
+6,"TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6096985659189081
+3,"XGBoost, TabM, RandomForest",0.6097004925589037
+3,"TabM, LightGBM, RandomForest",0.6097014051977134
+4,"MLP, RandomForest, CB_recent, CB_second",0.6097027561918463
+4,"XGBoost, TabM, LightGBM, ExtraTrees",0.6097030693036766
+4,"MLP, LightGBM, RandomForest, CB_second",0.6097102204043549
+1,CB_recent,0.609711022949148
+4,"LightGBM, RandomForest, CB_recent, CB_history",0.6097148082397491
+4,"XGBoost, RandomForest, CB_recent, CB_history",0.6097165607535932
+6,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_history",0.6097214366503043
+4,"XGBoost, MLP, RandomForest, CB_second",0.6097215350642147
+7,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6097266370314709
+6,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest, CB_recent",0.6097270576157007
+5,"XGBoost, MLP, LightGBM, ExtraTrees, CB_recent",0.6097279513053722
+6,"CatBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097281474453402
+7,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second",0.6097283691628146
+4,"CatBoost, RandomForest, CB_recent, CB_history",0.6097288916798574
+7,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.609729118972281
+6,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6097296865132549
+5,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees",0.6097300767713051
+7,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_second, CB_history",0.6097319547391714
+7,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6097326164725305
+7,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.609734213179319
+6,"XGBoost, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097343937566506
+4,"MLP, RandomForest, CB_second, CB_history",0.6097350605125078
+4,"CatBoost, MLP, RandomForest, CB_recent",0.6097357600755529
+6,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6097380098723175
+7,"XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6097392950812642
+7,"CatBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6097400129526804
+7,"MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6097403447226963
+4,"CatBoost, XGBoost, MLP, RandomForest",0.6097408305964352
+6,"TabM, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097409661367025
+4,"XGBoost, LightGBM, RandomForest, CB_second",0.6097444471717509
+7,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6097480877949012
+4,"CatBoost, MLP, LightGBM, RandomForest",0.6097485369549391
+7,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6097537935783968
+7,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6097557037885312
+4,"CatBoost, MLP, RandomForest, CB_history",0.6097568107205628
+4,"XGBoost, MLP, RandomForest, CB_recent",0.6097568689782155
+6,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6097573493896935
+4,"MLP, LightGBM, RandomForest, CB_recent",0.6097607003181021
+5,"XGBoost, MLP, LightGBM, ExtraTrees, CB_history",0.6097639638141749
+2,"XGBoost, LightGBM",0.6097656543261453
+7,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097669101533484
+6,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second",0.6097678199667123
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second",0.6097684107410805
+7,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6097699867290007
+4,"MLP, TabM, ExtraTrees, CB_second",0.6097728490259298
+7,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097740407883967
+6,"MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6097764008593063
+4,"CatBoost, ExtraTrees, CB_second, CB_history",0.6097766673991614
+4,"CatBoost, LightGBM, ExtraTrees, CB_second",0.6097786026330223
+4,"CatBoost, XGBoost, LightGBM, RandomForest",0.6097800630317859
+4,"CatBoost, XGBoost, ExtraTrees, CB_second",0.6097804033852958
+7,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6097810815997364
+2,"CatBoost, MLP",0.6097837021717704
+6,"MLP, TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6097858542752069
+4,"MLP, RandomForest, CB_recent, CB_history",0.6097870255517333
+7,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6097886261653849
+4,"LightGBM, ExtraTrees, CB_recent, CB_second",0.6097897110204469
+6,"CatBoost, XGBoost, TabM, LightGBM, ExtraTrees, RandomForest",0.6097905714999637
+4,"CatBoost, ExtraTrees, CB_recent, CB_second",0.6097914239645275
+4,"XGBoost, ExtraTrees, CB_recent, CB_second",0.6097951560477566
+6,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6097957794748734
+4,"CatBoost, MLP, TabM, ExtraTrees",0.6097966575303438
+4,"XGBoost, LightGBM, RandomForest, CB_recent",0.6097972239837991
+4,"LightGBM, ExtraTrees, CB_second, CB_history",0.6097974392290398
+6,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_second",0.6097987038140924
+6,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6098002528750969
+6,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.6098010787066376
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6098028807536793
+4,"MLP, LightGBM, RandomForest, CB_history",0.609804987388963
+4,"ExtraTrees, CB_recent, CB_second, CB_history",0.6098052730897365
+4,"XGBoost, MLP, RandomForest, CB_history",0.6098075144718452
+4,"MLP, TabM, ExtraTrees, CB_recent",0.6098080206428118
+6,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent",0.6098088308996681
+4,"XGBoost, ExtraTrees, CB_second, CB_history",0.6098090567722471
+7,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_history",0.609810203235926
+6,"CatBoost, MLP, TabM, ExtraTrees, RandomForest, CB_history",0.6098132858119358
+7,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6098135190971737
+4,"XGBoost, LightGBM, RandomForest, CB_history",0.6098185390922884
+6,"MLP, TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6098242129643461
+4,"CatBoost, XGBoost, ExtraTrees, CB_recent",0.609824581627759
+6,"CatBoost, XGBoost, MLP, TabM, ExtraTrees, RandomForest",0.6098250114409461
+4,"CatBoost, XGBoost, ExtraTrees, CB_history",0.6098266417004622
+6,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_recent",0.6098297882891555
+4,"CatBoost, LightGBM, ExtraTrees, CB_history",0.6098338130072091
+6,"CatBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest",0.6098356829068933
+4,"CatBoost, ExtraTrees, CB_recent, CB_history",0.6098372448416995
+4,"CatBoost, LightGBM, ExtraTrees, CB_recent",0.6098378215691225
+6,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6098387520614981
+4,"XGBoost, ExtraTrees, CB_recent, CB_history",0.6098468195229102
+6,"XGBoost, MLP, TabM, ExtraTrees, RandomForest, CB_history",0.6098472026094085
+4,"LightGBM, ExtraTrees, CB_recent, CB_history",0.6098501530390561
+4,"MLP, TabM, ExtraTrees, CB_history",0.6098517744524241
+2,"MLP, CB_recent",0.6098519650716098
+6,"MLP, TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6098533822260546
+2,"MLP, CB_second",0.609854173041189
+4,"XGBoost, MLP, TabM, ExtraTrees",0.6098845134969424
+4,"MLP, TabM, LightGBM, ExtraTrees",0.6098959300185565
+1,TabM,0.6098964422347488
+4,"XGBoost, MLP, LightGBM, RandomForest",0.6099161654931462
+3,"TabM, ExtraTrees, CB_second",0.6099208092184357
+6,"XGBoost, MLP, TabM, LightGBM, ExtraTrees, RandomForest",0.6099208656947216
+4,"CatBoost, MLP, ExtraTrees, CB_second",0.6099266283257474
+4,"XGBoost, LightGBM, ExtraTrees, CB_second",0.6099275398349275
+3,"CatBoost, TabM, ExtraTrees",0.6099316985876253
+1,CB_second,0.6099333765458318
+6,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_second, CB_history",0.6099346645517989
+6,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6099351342480464
+4,"MLP, ExtraTrees, CB_recent, CB_second",0.6099368637578679
+6,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099428781437579
+6,"LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6099458912459002
+6,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099460407651264
+6,"XGBoost, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6099470451399887
+6,"CatBoost, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6099508809987061
+4,"CatBoost, XGBoost, LightGBM, ExtraTrees",0.6099613052563929
+3,"TabM, ExtraTrees, CB_recent",0.6099617326378937
+5,"CatBoost, TabM, ExtraTrees, RandomForest, CB_second",0.6099638300680889
+4,"XGBoost, LightGBM, ExtraTrees, CB_recent",0.609963873021453
+6,"CatBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099649052595877
+6,"CatBoost, MLP, ExtraTrees, RandomForest, CB_second, CB_history",0.6099665368495084
+4,"CatBoost, MLP, ExtraTrees, CB_recent",0.6099686466508617
+6,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_second",0.6099716097226853
+4,"MLP, ExtraTrees, CB_second, CB_history",0.6099734383641207
+5,"TabM, ExtraTrees, RandomForest, CB_second, CB_history",0.6099742604479018
+6,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second",0.6099744601507047
+6,"XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099757937445064
+6,"MLP, ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6099769550373714
+6,"MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099769962718847
+6,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_recent, CB_history",0.6099770323414767
+5,"TabM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6099795361508177
+3,"TabM, ExtraTrees, CB_history",0.6099841221850736
+6,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.609984125191553
+4,"MLP, LightGBM, ExtraTrees, CB_second",0.6099857644738278
+6,"MLP, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6099887473668959
+4,"XGBoost, LightGBM, ExtraTrees, CB_history",0.6099889003111145
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_second",0.6099894841681514
+6,"XGBoost, MLP, ExtraTrees, RandomForest, CB_second, CB_history",0.6099903107211023
+4,"XGBoost, MLP, ExtraTrees, CB_second",0.6099920616064491
+4,"CatBoost, MLP, ExtraTrees, CB_history",0.6099937442762774
+6,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.609994091474546
+3,"CatBoost, RandomForest, CB_second",0.609994942245138
+6,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6099959242486372
+5,"CatBoost, TabM, ExtraTrees, RandomForest, CB_history",0.6100025284700247
+5,"TabM, LightGBM, ExtraTrees, RandomForest, CB_second",0.610003724819314
+5,"XGBoost, TabM, ExtraTrees, RandomForest, CB_second",0.6100040570530075
+6,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_recent",0.6100057199608901
+6,"CatBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_history",0.6100079795699929
+4,"MLP, ExtraTrees, CB_recent, CB_history",0.6100092188584043
+4,"CatBoost, XGBoost, MLP, ExtraTrees",0.6100097859231156
+4,"XGBoost, MLP, ExtraTrees, CB_recent",0.6100112118258704
+2,"MLP, LightGBM",0.6100132812192253
+5,"CatBoost, TabM, ExtraTrees, RandomForest, CB_recent",0.6100150636094553
+6,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest, CB_history",0.6100151399206676
+6,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6100152469109997
+4,"MLP, LightGBM, ExtraTrees, CB_recent",0.6100200230139506
+5,"TabM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6100216470304096
+6,"XGBoost, MLP, ExtraTrees, RandomForest, CB_recent, CB_history",0.6100217191263375
+6,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_history",0.6100219256101572
+4,"CatBoost, MLP, LightGBM, ExtraTrees",0.6100225357112282
+6,"MLP, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6100267950184644
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_history",0.6100278744330292
+5,"CatBoost, XGBoost, TabM, ExtraTrees, RandomForest",0.6100306660547974
+3,"LightGBM, RandomForest, CB_second",0.6100307711852396
+6,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent",0.610031224393223
+6,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6100348751183766
+2,"XGBoost, MLP",0.6100376242886402
+5,"XGBoost, TabM, ExtraTrees, RandomForest, CB_recent",0.610041011283881
+2,"MLP, TabM",0.6100410153181888
+5,"CatBoost, TabM, LightGBM, ExtraTrees, RandomForest",0.6100422379461317
+5,"XGBoost, TabM, ExtraTrees, RandomForest, CB_history",0.6100467973773431
+3,"RandomForest, CB_recent, CB_second",0.6100477223069617
+6,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_second",0.6100498141751934
+5,"TabM, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6100501687816223
+5,"TabM, LightGBM, ExtraTrees, RandomForest, CB_history",0.6100519684372355
+3,"RandomForest, CB_second, CB_history",0.6100530857652838
+3,"CatBoost, RandomForest, CB_history",0.61006088899032
+3,"XGBoost, RandomForest, CB_second",0.6100609715750764
+3,"CatBoost, XGBoost, RandomForest",0.6100644144874773
+4,"XGBoost, MLP, ExtraTrees, CB_history",0.6100659218657574
+3,"CatBoost, LightGBM, RandomForest",0.6100679568507306
+4,"MLP, LightGBM, ExtraTrees, CB_history",0.6100683468938137
+1,LightGBM,0.6100715941144957
+3,"XGBoost, TabM, ExtraTrees",0.6100746566109966
+3,"CatBoost, RandomForest, CB_recent",0.6100759923802268
+6,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6100805516760978
+2,"MLP, CB_history",0.6100807624064136
+3,"MLP, TabM, RandomForest",0.6100816125464703
+6,"CatBoost, XGBoost, MLP, LightGBM, ExtraTrees, RandomForest",0.6100818883002294
+3,"TabM, LightGBM, ExtraTrees",0.6100846098594777
+3,"LightGBM, RandomForest, CB_recent",0.6100993991826357
+1,CB_history,0.6100995464105597
+6,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest, CB_history",0.6101002127633958
+3,"XGBoost, RandomForest, CB_recent",0.6101025968082958
+3,"RandomForest, CB_recent, CB_history",0.6101240138618539
+3,"LightGBM, RandomForest, CB_history",0.6101242898864518
+3,"XGBoost, RandomForest, CB_history",0.6101387646466692
+5,"MLP, TabM, ExtraTrees, RandomForest, CB_second",0.6101389757776541
+5,"XGBoost, TabM, LightGBM, ExtraTrees, RandomForest",0.6101602128823532
+5,"CatBoost, MLP, TabM, ExtraTrees, RandomForest",0.6101676144528707
+5,"MLP, TabM, ExtraTrees, RandomForest, CB_recent",0.6101749571835422
+5,"MLP, TabM, ExtraTrees, RandomForest, CB_history",0.6101952648096789
+3,"MLP, RandomForest, CB_second",0.6102051253046943
+4,"XGBoost, MLP, LightGBM, ExtraTrees",0.6102103643401335
+3,"CatBoost, MLP, RandomForest",0.6102132003199091
+5,"XGBoost, MLP, TabM, ExtraTrees, RandomForest",0.6102328897957141
+5,"MLP, TabM, LightGBM, ExtraTrees, RandomForest",0.6102415174854348
+3,"MLP, RandomForest, CB_recent",0.6102427840368544
+3,"CatBoost, ExtraTrees, CB_second",0.6102463128975497
+5,"CatBoost, ExtraTrees, RandomForest, CB_second, CB_history",0.6102543744189992
+1,XGBoost,0.6102559493619357
+5,"CatBoost, ExtraTrees, RandomForest, CB_recent, CB_second",0.6102706109167205
+5,"ExtraTrees, RandomForest, CB_recent, CB_second, CB_history",0.6102728065866665
+5,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_second",0.6102728529841366
+5,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_second",0.6102731362924172
+3,"ExtraTrees, CB_recent, CB_second",0.6102744963984981
+5,"LightGBM, ExtraTrees, RandomForest, CB_second, CB_history",0.6102783799935684
+5,"LightGBM, ExtraTrees, RandomForest, CB_recent, CB_second",0.6102803375901236
+5,"XGBoost, ExtraTrees, RandomForest, CB_recent, CB_second",0.6102823850937281
+5,"XGBoost, ExtraTrees, RandomForest, CB_second, CB_history",0.6102844018036029
+3,"ExtraTrees, CB_second, CB_history",0.6102861300586238
+3,"CatBoost, ExtraTrees, CB_history",0.610291512625039
+3,"CatBoost, ExtraTrees, CB_recent",0.610300678257597
+5,"CatBoost, ExtraTrees, RandomForest, CB_recent, CB_history",0.6103065104669152
+5,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_history",0.6103090808592
+5,"CatBoost, XGBoost, ExtraTrees, RandomForest, CB_recent",0.6103144921229076
+5,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_history",0.61031505456376
+3,"MLP, RandomForest, CB_history",0.6103195408892318
+5,"XGBoost, ExtraTrees, RandomForest, CB_recent, CB_history",0.6103221076926407
+5,"CatBoost, MLP, ExtraTrees, RandomForest, CB_second",0.6103240875896049
+5,"CatBoost, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6103243900876497
+5,"LightGBM, ExtraTrees, RandomForest, CB_recent, CB_history",0.6103256471539203
+3,"ExtraTrees, CB_recent, CB_history",0.6103291973325489
+3,"LightGBM, ExtraTrees, CB_second",0.6103298203628921
+5,"MLP, ExtraTrees, RandomForest, CB_recent, CB_second",0.6103307219187547
+3,"MLP, LightGBM, RandomForest",0.6103452262544348
+5,"MLP, ExtraTrees, RandomForest, CB_second, CB_history",0.6103468581965121
+3,"XGBoost, MLP, RandomForest",0.6103498034846323
+3,"XGBoost, ExtraTrees, CB_second",0.6103516405098458
+3,"CatBoost, XGBoost, ExtraTrees",0.6103522768193078
+3,"XGBoost, LightGBM, RandomForest",0.6103541519930035
+3,"CatBoost, LightGBM, ExtraTrees",0.6103643250783862
+5,"CatBoost, MLP, ExtraTrees, RandomForest, CB_recent",0.6103644115913796
+3,"XGBoost, ExtraTrees, CB_recent",0.61036530801257
+3,"LightGBM, ExtraTrees, CB_recent",0.6103704627168456
+5,"MLP, LightGBM, ExtraTrees, RandomForest, CB_second",0.610372422964686
+5,"CatBoost, MLP, ExtraTrees, RandomForest, CB_history",0.6103733253352351
+5,"XGBoost, MLP, ExtraTrees, RandomForest, CB_second",0.6103750922877478
+5,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_second",0.6103774448987405
+5,"MLP, ExtraTrees, RandomForest, CB_recent, CB_history",0.610383351585861
+5,"CatBoost, XGBoost, MLP, ExtraTrees, RandomForest",0.6103999526895963
+5,"XGBoost, MLP, ExtraTrees, RandomForest, CB_recent",0.6104009837476717
+3,"LightGBM, ExtraTrees, CB_history",0.6104012520189813
+3,"XGBoost, ExtraTrees, CB_history",0.6104072644170973
+5,"MLP, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6104079568904056
+5,"CatBoost, MLP, LightGBM, ExtraTrees, RandomForest",0.6104094067629615
+5,"CatBoost, XGBoost, LightGBM, ExtraTrees, RandomForest",0.6104125005670639
+5,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_recent",0.6104142319200755
+5,"XGBoost, LightGBM, ExtraTrees, RandomForest, CB_history",0.6104232817014973
+5,"XGBoost, MLP, ExtraTrees, RandomForest, CB_history",0.6104285249370935
+5,"MLP, LightGBM, ExtraTrees, RandomForest, CB_history",0.6104314475959212
+2,"TabM, RandomForest",0.6104381304032275
+4,"TabM, ExtraTrees, RandomForest, CB_second",0.6104752045513951
+4,"CatBoost, TabM, ExtraTrees, RandomForest",0.6105022705715408
+4,"TabM, ExtraTrees, RandomForest, CB_recent",0.6105191233533163
+4,"TabM, ExtraTrees, RandomForest, CB_history",0.6105211270456938
+5,"XGBoost, MLP, LightGBM, ExtraTrees, RandomForest",0.6105384339526456
+4,"XGBoost, TabM, ExtraTrees, RandomForest",0.6105972141670437
+4,"TabM, LightGBM, ExtraTrees, RandomForest",0.6106046815537644
+3,"MLP, TabM, ExtraTrees",0.610614712087772
+3,"MLP, ExtraTrees, CB_second",0.6106562998428684
+3,"CatBoost, MLP, ExtraTrees",0.6106624005493022
+3,"MLP, ExtraTrees, CB_recent",0.6106665641164382
+3,"XGBoost, LightGBM, ExtraTrees",0.6106852266001901
+3,"MLP, ExtraTrees, CB_history",0.6107498926176667
+4,"CatBoost, ExtraTrees, RandomForest, CB_second",0.610794738107445
+4,"ExtraTrees, RandomForest, CB_second, CB_history",0.6108067799557245
+4,"ExtraTrees, RandomForest, CB_recent, CB_second",0.6108106015148241
+4,"CatBoost, ExtraTrees, RandomForest, CB_history",0.6108307814989647
+4,"MLP, TabM, ExtraTrees, RandomForest",0.6108358094982465
+3,"XGBoost, MLP, ExtraTrees",0.6108361202894013
+3,"MLP, LightGBM, ExtraTrees",0.6108397328658175
+4,"CatBoost, ExtraTrees, RandomForest, CB_recent",0.6108460412755685
+4,"ExtraTrees, RandomForest, CB_recent, CB_history",0.6108520089965069
+2,"CatBoost, RandomForest",0.6108572222854239
+4,"LightGBM, ExtraTrees, RandomForest, CB_second",0.610857944077235
+4,"XGBoost, ExtraTrees, RandomForest, CB_second",0.6108681723321615
+4,"CatBoost, XGBoost, ExtraTrees, RandomForest",0.6108896033073
+4,"XGBoost, ExtraTrees, RandomForest, CB_recent",0.6108968913507347
+4,"CatBoost, LightGBM, ExtraTrees, RandomForest",0.6108982986549278
+4,"LightGBM, ExtraTrees, RandomForest, CB_recent",0.6109017744936516
+4,"LightGBM, ExtraTrees, RandomForest, CB_history",0.6109087641212136
+2,"RandomForest, CB_second",0.6109093718198098
+4,"XGBoost, ExtraTrees, RandomForest, CB_history",0.6109101995795306
+2,"RandomForest, CB_recent",0.6109450826937739
+4,"MLP, ExtraTrees, RandomForest, CB_second",0.6109735619742408
+4,"CatBoost, MLP, ExtraTrees, RandomForest",0.6109980613285337
+2,"RandomForest, CB_history",0.6109992741294801
+4,"MLP, ExtraTrees, RandomForest, CB_recent",0.611000468167079
+4,"MLP, ExtraTrees, RandomForest, CB_history",0.6110361351932985
+4,"XGBoost, LightGBM, ExtraTrees, RandomForest",0.6110929399394004
+2,"LightGBM, RandomForest",0.6111053727873617
+4,"XGBoost, MLP, ExtraTrees, RandomForest",0.61110988391643
+4,"MLP, LightGBM, ExtraTrees, RandomForest",0.6111137702850882
+2,"XGBoost, RandomForest",0.6111386575733003
+2,"TabM, ExtraTrees",0.6112103768489096
+2,"CatBoost, ExtraTrees",0.6114381912607612
+2,"ExtraTrees, CB_recent",0.6114718337428096
+2,"ExtraTrees, CB_second",0.6114943182636763
+2,"ExtraTrees, CB_history",0.6115363401622793
+3,"TabM, ExtraTrees, RandomForest",0.6115409793437946
+2,"MLP, RandomForest",0.6115777448174059
+2,"LightGBM, ExtraTrees",0.6117852097076953
+2,"XGBoost, ExtraTrees",0.6118015670730844
+3,"ExtraTrees, RandomForest, CB_second",0.6118720088267141
+3,"CatBoost, ExtraTrees, RandomForest",0.6118845327396295
+3,"ExtraTrees, RandomForest, CB_recent",0.6118990094816951
+3,"ExtraTrees, RandomForest, CB_history",0.6119105570278868
+3,"LightGBM, ExtraTrees, RandomForest",0.612067339362154
+3,"XGBoost, ExtraTrees, RandomForest",0.6120714840545186
+3,"MLP, ExtraTrees, RandomForest",0.6123086315572608
+2,"MLP, ExtraTrees",0.6125980893430139
+1,MLP,0.6131627009115305
+1,RandomForest,0.6144913451446988
+2,"ExtraTrees, RandomForest",0.6145969721635965
+1,ExtraTrees,0.616813425940473
